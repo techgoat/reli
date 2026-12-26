@@ -1,0 +1,25 @@
+[project]
+name = "reli"
+version = "0.1.0"
+description = "Real Estate Location Intelligence (RELI) — CLI for comprehensive location due-diligence reports"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "typer>=0.12",
+    "rich>=13.7",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "httpx>=0.27",
+    "meteostat>=1.6",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+reli = "reli.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/reli"]

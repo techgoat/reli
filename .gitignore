@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Logs and reports (keep examples)
+logs/*.jsonl
+reports/*.md
+!reports/example_*.md
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# uv
+.python-version
+uv.lock
+
+# Distribution
+dist/
+build/
+*.egg-info/
